@@ -1,0 +1,20 @@
+{
+  "name": "javascript-backend-interview-practice",
+  "version": "1.0.0",
+  "description": "Daily JavaScript, Node.js, backend logic, and interview problem-solving practice.",
+  "private": false,
+  "type": "commonjs",
+  "scripts": {
+    "new": "node scripts/new-problem.js",
+    "test": "node scripts/run-tests.js"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "interview-practice",
+    "backend",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT"
+}
